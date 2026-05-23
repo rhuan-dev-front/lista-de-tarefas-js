@@ -1,0 +1,27 @@
+input {
+background-color: rgba(149, 211, 211, 1);
+padding: 10px;
+border: none;
+border-radius: 10px;
+outline: none;
+font-size: 16px;
+}
+
+::placeholder {
+    color: black;
+}
+
+button {
+    margin-bottom: auto;
+    background-color: rgb(149, 211, 211, 1);
+    color: rgb(0, 0, 0);
+    padding: 10px ;
+    border-radius: 10px;
+    font-size: 16px;
+}   
+
+button:hover {
+    color: aquamarine;
+    cursor: pointer;
+
+}
